@@ -17,7 +17,7 @@ import 'pages/edit_guardian_screen.dart';
 import 'pages/profile_screen.dart';
 import 'pages/change_password.dart'; // <-- Import your change password page here
 import 'layout/main_layout.dart';
-import '../models/guardian.dart'
+import '../models/guardian.dart';
 
 class AppRoutes {
   static const String splash = '/';
